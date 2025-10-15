@@ -1,0 +1,7 @@
+.venv
+assignment_zip_files
+__pycache__
+.ipynb_checkpoints
+.DS_Store
+release
+marking
